@@ -1,0 +1,146 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>CYBERNEX TECHNOLOGIES</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #071426;
+    color: white;
+}
+
+header {
+    padding: 22px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #18354c;
+}
+
+.logo {
+    color: #2dd4bf;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.hero {
+    text-align: center;
+    padding: 85px 20px;
+}
+
+h1 {
+    font-size: 38px;
+    color: #5eead4;
+}
+
+.hero p {
+    color: #b9d4e7;
+    line-height: 1.7;
+}
+
+button {
+    background: #0d9488;
+    color: white;
+    border: 0;
+    padding: 15px 25px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.services {
+    padding: 25px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.card {
+    background: #10283d;
+    padding: 22px;
+    border-radius: 12px;
+    border: 1px solid #21445a;
+}
+
+.card h3 {
+    color: #5eead4;
+}
+
+.card p {
+    color: #b9d4e7;
+    font-size: 14px;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    color: #8ca9bd;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+        CYBERNEX TECHNOLOGIES
+    </div>
+    <div>🔐</div>
+</header>
+
+<section class="hero">
+
+    <h1>EL FUTURO ES DIGITAL</h1>
+
+    <p>
+        Construimos soluciones tecnológicas.
+        Protegemos la información.
+        Innovamos para un mundo más seguro.
+    </p>
+
+    <button onclick="document.getElementById('servicios').scrollIntoView({behavior:'smooth'})">
+        EXPLORAR
+    </button>
+
+</section>
+
+<section class="services" id="servicios">
+
+    <div class="card">
+        <h3>🔐 Ciberseguridad</h3>
+        <p>Protección y seguridad digital.</p>
+    </div>
+
+    <div class="card">
+        <h3>💻 Tecnología</h3>
+        <p>Innovación y desarrollo tecnológico.</p>
+    </div>
+
+    <div class="card">
+        <h3>🛡️ Protección</h3>
+        <p>Buenas prácticas de seguridad informática.</p>
+    </div>
+
+    <div class="card">
+        <h3>🚀 Innovación</h3>
+        <p>Creando nuevas soluciones digitales.</p>
+    </div>
+
+</section>
+
+<footer>
+    CYBERNEX TECHNOLOGIES © 2026
+    <p>Protegiendo el futuro digital.</p>
+</footer>
+
+</body>
+</html>
