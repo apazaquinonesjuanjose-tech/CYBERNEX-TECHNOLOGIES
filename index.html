@@ -4,86 +4,196 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>CYBERNEX TECHNOLOGIES</title>
+<meta name="description" content="CYBERNEX TECHNOLOGIES: innovación, desarrollo tecnológico y ciberseguridad.">
+<title>CYBERNEX TECHNOLOGIES | Seguridad Digital</title>
 
 <style>
 * {
-    box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
 }
 
 body {
-    margin: 0;
-    font-family: Arial, sans-serif;
-    background: #071426;
-    color: white;
+  font-family: Arial, sans-serif;
+  background: #071426;
+  color: white;
 }
 
 header {
-    padding: 22px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    border-bottom: 1px solid #18354c;
+  background: #0b1b2e;
+  padding: 20px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  border-bottom: 1px solid #18354c;
 }
 
 .logo {
-    color: #2dd4bf;
-    font-weight: bold;
-    font-size: 18px;
+  color: #5eead4;
+  font-size: 19px;
+  font-weight: bold;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 15px;
+  font-size: 13px;
+}
+
+nav a:hover {
+  color: #5eead4;
 }
 
 .hero {
-    text-align: center;
-    padding: 85px 20px;
+  text-align: center;
+  padding: 110px 20px;
+  background: radial-gradient(
+    circle at center,
+    #12364b,
+    #071426 70%
+  );
 }
 
-h1 {
-    font-size: 38px;
-    color: #5eead4;
+.hero h1 {
+  font-size: clamp(35px, 7vw, 60px);
+  color: #5eead4;
+  margin-bottom: 22px;
 }
 
 .hero p {
-    color: #b9d4e7;
-    line-height: 1.7;
+  color: #b9d4e7;
+  line-height: 1.8;
+  max-width: 650px;
+  margin: auto;
+  font-size: 17px;
 }
 
-button {
-    background: #0d9488;
-    color: white;
-    border: 0;
-    padding: 15px 25px;
-    border-radius: 8px;
-    font-weight: bold;
+.btn {
+  display: inline-block;
+  background: #0d9488;
+  color: white;
+  padding: 16px 28px;
+  border-radius: 8px;
+  text-decoration: none;
+  margin-top: 30px;
+  font-weight: bold;
 }
 
-.services {
-    padding: 25px;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 15px;
+.btn:hover {
+  background: #14b8a6;
+  transform: translateY(-3px);
+}
+
+section {
+  padding: 75px 8%;
+  scroll-margin-top: 70px;
+}
+
+.section-title {
+  color: #5eead4;
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 35px;
+}
+
+.about {
+  text-align: center;
+  color: #b9d4e7;
+  line-height: 1.9;
+  max-width: 800px;
+  margin: auto;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
 }
 
 .card {
-    background: #10283d;
-    padding: 22px;
-    border-radius: 12px;
-    border: 1px solid #21445a;
+  background: #10283d;
+  padding: 27px;
+  border-radius: 15px;
+  border: 1px solid #25445b;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  border-color: #5eead4;
 }
 
 .card h3 {
-    color: #5eead4;
+  color: #5eead4;
+  margin: 15px 0;
 }
 
 .card p {
-    color: #b9d4e7;
-    font-size: 14px;
+  color: #b9d4e7;
+  line-height: 1.7;
+}
+
+.icon {
+  font-size: 32px;
+}
+
+.project {
+  background: #0b1b2e;
+  text-align: center;
+}
+
+.contact {
+  text-align: center;
+}
+
+.contact p {
+  color: #b9d4e7;
+  line-height: 2;
 }
 
 footer {
-    text-align: center;
-    padding: 30px;
-    color: #8ca9bd;
+  text-align: center;
+  padding: 30px;
+  background: #0b1b2e;
+  color: #8ca9bd;
+  border-top: 1px solid #25445b;
+}
+
+@media(max-width:600px) {
+  header {
+    padding: 17px;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  nav {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+  }
+
+  nav a {
+    margin: 0;
+    font-size: 12px;
+  }
+
+  .hero {
+    padding: 85px 20px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  section {
+    padding: 60px 22px;
+  }
 }
 </style>
 </head>
@@ -91,55 +201,169 @@ footer {
 <body>
 
 <header>
-    <div class="logo">
-        CYBERNEX TECHNOLOGIES
-    </div>
-    <div>🔐</div>
+  <div class="logo">🔐 CYBERNEX</div>
+
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#nosotros">Empresa</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#proyectos">Proyectos</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
 </header>
 
-<section class="hero">
+<section class="hero" id="inicio">
 
-    <h1>EL FUTURO ES DIGITAL</h1>
+  <h1>EL FUTURO ES DIGITAL</h1>
 
-    <p>
-        Construimos soluciones tecnológicas.
-        Protegemos la información.
-        Innovamos para un mundo más seguro.
-    </p>
+  <p>
+    Bienvenido a CYBERNEX TECHNOLOGIES.
+    Innovación tecnológica, desarrollo y
+    ciberseguridad para un mundo conectado.
+  </p>
 
-    <button onclick="document.getElementById('servicios').scrollIntoView({behavior:'smooth'})">
-        EXPLORAR
-    </button>
+  <a href="#servicios" class="btn">
+    DESCUBRIR SERVICIOS
+  </a>
 
 </section>
 
-<section class="services" id="servicios">
+<section id="nosotros">
+
+  <h2 class="section-title">QUIÉNES SOMOS</h2>
+
+  <div class="about">
+    <p>
+      CYBERNEX TECHNOLOGIES es un proyecto
+      tecnológico enfocado en desarrollar
+      soluciones digitales y promover la
+      seguridad informática.
+    </p>
+
+    <br>
+
+    <p>
+      Nuestra visión es construir herramientas
+      innovadoras que ayuden a proteger
+      personas, empresas y organizaciones.
+    </p>
+  </div>
+
+  <div class="grid" style="margin-top:35px">
 
     <div class="card">
-        <h3>🔐 Ciberseguridad</h3>
-        <p>Protección y seguridad digital.</p>
+      <h3>🎯 NUESTRA MISIÓN</h3>
+      <p>
+        Desarrollar soluciones tecnológicas
+        y promover una cultura de seguridad
+        digital.
+      </p>
     </div>
 
     <div class="card">
-        <h3>💻 Tecnología</h3>
-        <p>Innovación y desarrollo tecnológico.</p>
+      <h3>🚀 NUESTRA VISIÓN</h3>
+      <p>
+        Convertirnos en una empresa tecnológica
+        reconocida por su innovación y
+        compromiso con la ciberseguridad.
+      </p>
+    </div>
+
+  </div>
+
+</section>
+
+<section id="servicios">
+
+  <h2 class="section-title">NUESTROS SERVICIOS</h2>
+
+  <div class="grid">
+
+    <div class="card">
+      <div class="icon">🔐</div>
+      <h3>Ciberseguridad</h3>
+      <p>
+        Buenas prácticas de seguridad,
+        evaluación de riesgos y protección
+        de información.
+      </p>
     </div>
 
     <div class="card">
-        <h3>🛡️ Protección</h3>
-        <p>Buenas prácticas de seguridad informática.</p>
+      <div class="icon">💻</div>
+      <h3>Desarrollo tecnológico</h3>
+      <p>
+        Diseño y creación de páginas web
+        y herramientas digitales.
+      </p>
     </div>
 
     <div class="card">
-        <h3>🚀 Innovación</h3>
-        <p>Creando nuevas soluciones digitales.</p>
+      <div class="icon">🌐</div>
+      <h3>Seguridad de redes</h3>
+      <p>
+        Aprendizaje, análisis y evaluación
+        autorizada de redes informáticas.
+      </p>
     </div>
+
+    <div class="card">
+      <div class="icon">🛡️</div>
+      <h3>Protección digital</h3>
+      <p>
+        Orientación sobre contraseñas,
+        privacidad y protección de cuentas.
+      </p>
+    </div>
+
+  </div>
+
+</section>
+
+<section class="project" id="proyectos">
+
+  <h2 class="section-title">NUESTROS PROYECTOS</h2>
+
+  <div class="card">
+    <div class="icon">⚙️</div>
+    <h3>CYBERNEX SECURITY TOOL</h3>
+    <p>
+      Nuestra primera herramienta educativa
+      para aprender sobre seguridad digital.
+    </p>
+    <p style="margin-top:15px;color:#5eead4">
+      EN DESARROLLO
+    </p>
+  </div>
+
+</section>
+
+<section class="contact" id="contacto">
+
+  <h2 class="section-title">CONTACTO</h2>
+
+  <p>
+    ¿Quieres conocer nuestros proyectos
+    tecnológicos?
+  </p>
+
+  <p>
+    CYBERNEX TECHNOLOGIES<br>
+    Innovación y seguridad digital.
+  </p>
+
+  <a href="https://github.com/"
+     class="btn"
+     target="_blank"
+     rel="noopener">
+     VISITAR GITHUB
+  </a>
 
 </section>
 
 <footer>
-    CYBERNEX TECHNOLOGIES © 2026
-    <p>Protegiendo el futuro digital.</p>
+  <p>CYBERNEX TECHNOLOGIES © 2026</p>
+  <p>Protegiendo el futuro digital.</p>
 </footer>
 
 </body>
